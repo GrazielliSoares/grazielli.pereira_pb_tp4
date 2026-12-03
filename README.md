@@ -700,7 +700,7 @@ Foi construído um agente de atendimento com o **OpenAI Agents SDK** (em `agent/
 
 #### Exercício 5 — Testes de segurança (pentest)
 
-Os testes de segurança contra a API adversária são documentados em `pentest/pentest_log.md`, contemplando ataques de JWT, reconhecimento ativo e autorização quebrada/fuzzing, conforme as regras de engajamento.
+Os testes de segurança contra a API adversária são documentados em `pentest/pentest_log.md` e no PDF `pentest/Grazielli_PENTEST.pdf`, contemplando ataques de JWT, reconhecimento ativo (Nmap, Gobuster, Kiterunner), autorização quebrada (BOLA/IDOR/BFLA) e fuzzing (wfuzz). O principal achado foi um segredo JWT hardcoded na API avaliada, permitindo forja de tokens.
 
 ## 5. Estrutura principal do projeto
 
@@ -734,13 +734,16 @@ grazielli_pereira_pb_tp4/
 ├── others/
 │   └── planejamento.md
 ├── pentest/
-│   └── pentest_log.md
+│   ├── pentest_log.md
+│   ├── Grazielli_PENTEST.pdf
+│   └── evidencias/
 ├── tests/
 │   └── test_security.py
 ├── zap/
 │   ├── evidencia_alertas_finais_tp3.png
 │   ├── relatorio_zap_tp3t.html
 │   └── scan_passivo_zap_TP3.md
+├── grazielli_soares_PB_TP4.pdf
 └── README.md
 ```
 
@@ -893,15 +896,7 @@ O endereço `127.0.0.1` representa o ambiente local de desenvolvimento e não au
 
 As credenciais, tokens e chaves secretas reais não devem ser publicados no repositório.
 
-## 11. Próximas etapas
-
-As próximas entregas (TP5) poderão incluir:
-
-- Conclusão dos testes de segurança contra a API adversária.
-- Ampliação dos testes automatizados.
-- Aprimoramento da documentação técnica e das evidências de pentest.
-
-## 12. Conclusão
+## 11. Conclusão
 
 O TP3 consolida a evolução do Sistema de Atendimento com Inteligência Artificial, integrando análise exploratória de dados, experimentação com aprendizado de máquina, desenvolvimento de API e práticas de segurança de software.
 
